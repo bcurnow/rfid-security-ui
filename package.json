@@ -16,7 +16,7 @@
     "bootstrap-vue-next": "^1.5.1",
     "core-js": "^3.52.0",
     "mutationobserver-shim": "^0.3.7",
-    "vue": "^3.5.47",
+    "vue": "^3.5.48",
     "vue-component-type-helpers": "^3.4.0",
     "vue-feather": "^2.0.0",
     "vue-router": "^5.7.7"
